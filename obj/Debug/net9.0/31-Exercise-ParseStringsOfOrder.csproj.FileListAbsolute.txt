@@ -1,0 +1,15 @@
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\bin\Debug\net9.0\31-Exercise-ParseStringsOfOrder.exe
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\bin\Debug\net9.0\31-Exercise-ParseStringsOfOrder.deps.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\bin\Debug\net9.0\31-Exercise-ParseStringsOfOrder.runtimeconfig.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\bin\Debug\net9.0\31-Exercise-ParseStringsOfOrder.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\bin\Debug\net9.0\31-Exercise-ParseStringsOfOrder.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.AssemblyInfoInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.AssemblyInfo.cs
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.csproj.CoreCompileInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\refint\31-Exercise-ParseStringsOfOrder.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.genruntimeconfig.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\ref\31-Exercise-ParseStringsOfOrder.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\31-Exercise-ParseStringsOfOrder\obj\Debug\net9.0\31-Exercise-ParseStringsOfOrder.sourcelink.json

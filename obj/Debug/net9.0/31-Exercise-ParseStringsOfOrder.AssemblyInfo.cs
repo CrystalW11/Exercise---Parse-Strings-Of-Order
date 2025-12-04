@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("31-Exercise-ParseStringsOfOrder")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad7987c2609b142ef7ce1460abbaaff8665ead5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a51818144463a5fcc47dce30b4794b8ed1d7c52b")]
 [assembly: System.Reflection.AssemblyProductAttribute("31-Exercise-ParseStringsOfOrder")]
 [assembly: System.Reflection.AssemblyTitleAttribute("31-Exercise-ParseStringsOfOrder")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
